@@ -1,0 +1,123 @@
+{
+  "library": "مكتبة سارتي — مشاريع أحمد صبره",
+  "updated": "2026-12-31",
+  "projects": [
+    {
+      "name": "Spark_AI",
+      "desc": "مساعدك سارتي للكود وتصميم البرامج والوسائط",
+      "version": "v1.12.0",
+      "url": "https://github.com/ahmedsbra/spark-ai-releases/releases/download/v1.12.0/Spark_AI-Setup-v1.12.0.exe",
+      "file": "Spark_AI-Setup-v1.12.0.exe",
+      "public": true
+    },
+    {
+      "name": "SparkCamera",
+      "desc": "برنامج كاميرات RTSP/ONVIF أصلي",
+      "version": "v1.0.0",
+      "url": "https://github.com/ahmedsbra/sparkcamera-releases/releases/download/v1.0.0/SparkCamera-Setup-v1.0.0.exe",
+      "file": "SparkCamera-Setup-v1.0.0.exe",
+      "public": true
+    },
+    {
+      "name": "SparkChat أندرويد",
+      "desc": "محادثات ومكالمات وحالات",
+      "version": "v3.13.66",
+      "url": "https://github.com/ahmedsbra/sparkchat-releases/releases/download/v3.13.66/SparkChat.apk",
+      "file": "SparkChat.apk",
+      "public": true
+    },
+    {
+      "name": "WEJA2024",
+      "desc": "برنامج المحاسبة الجهبذ بكود أصلي",
+      "version": "v1.3.0",
+      "url": "https://github.com/ahmedsbra/weja2024-releases/releases/download/v1.3.0/WEJA2024-Setup-x64.exe",
+      "file": "WEJA2024-Setup-x64.exe",
+      "public": true
+    },
+    {
+      "name": "SparkManager2027",
+      "desc": "برنامج محاسبة عربي متعدد الشركات",
+      "version": "v1.3.1",
+      "url": "https://github.com/ahmedsbra/sparkmanager2027-releases/releases/download/v1.3.1/SparkManager2027-Setup-x64.exe",
+      "file": "SparkManager2027-Setup-x64.exe",
+      "public": true
+    },
+    {
+      "name": "برنامج الإيجارات",
+      "desc": "إدارة الإيجارات والعقود",
+      "version": "v1.5.36",
+      "url": "https://github.com/ahmedsbra/ejar-app-releases/releases/download/v1.5.36/EjarApp-Setup-x64.exe",
+      "file": "EjarApp-Setup-x64.exe",
+      "public": true
+    },
+    {
+      "name": "برنامج التروس والمراوح",
+      "desc": "تصميم تروس ومراوح وتصدير G-code",
+      "version": "v1.1.0",
+      "url": "https://github.com/ahmedsbra/gears-fans-releases/releases/download/v1.1.0/GearsFans-Setup-x64.exe",
+      "file": "GearsFans-Setup-x64.exe",
+      "public": true
+    },
+    {
+      "name": "برنامج الأقساط والتمويل",
+      "desc": "أقساط وتمويل متعدد المستخدمين",
+      "version": "v1.16.16",
+      "url": "https://github.com/ahmedsbra/aqsat-app-releases/releases/download/v1.16.16/AqsatApp-Setup-x64.exe",
+      "file": "AqsatApp-Setup-x64.exe",
+      "public": true
+    },
+    {
+      "name": "لوحة مهام أحمد",
+      "desc": "لوحة مهام ومتابعات",
+      "version": "v11.0.0",
+      "url": "https://github.com/ahmedsbra/ahmed-dashboard-releases/releases/download/v11.0.0/AhmedDashboard-Setup-x64.exe",
+      "file": "AhmedDashboard-Setup-x64.exe",
+      "public": true
+    },
+    {
+      "name": "AhmedSlicer",
+      "desc": "مقطّع طباعة ثلاثية الأبعاد عربي",
+      "version": "v1.12.2",
+      "url": "https://github.com/ahmedsbra/ahmed-slicer-releases/releases/download/v1.12.2/AhmedSlicer-Setup-x64.exe",
+      "file": "AhmedSlicer-Setup-x64.exe",
+      "public": true
+    },
+    {
+      "name": "AHMED123_Desing",
+      "desc": "تصميم ثلاثي الأبعاد",
+      "version": "v1.6.3",
+      "url": "https://github.com/ahmedsbra/ahmed123-design-releases/releases/download/v1.6.3/AHMED123_Desing-Setup-x64.exe",
+      "file": "AHMED123_Desing-Setup-x64.exe",
+      "public": true
+    },
+    {
+      "name": "شاشة مخرطة WM210V",
+      "desc": "فيرموير CrowPanel OTA",
+      "version": "v4.58",
+      "url": "https://github.com/ahmedsbra/wm210v-crowpanel-releases/releases/download/v4.58/WM210V_CrowPanel_HMI_v4_58.bin",
+      "file": "WM210V_CrowPanel_HMI_v4_58.bin",
+      "public": true
+    },
+    {
+      "name": "مصدر SparkChat النظيف",
+      "desc": "كود الخادم والأندرويد والآيفون والويندوز",
+      "version": "v3.13.65",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "مشروع المخرطة 2027 كاملاً",
+      "desc": "البرنامج والتوصيلات والتعريفات والتقارير والسكربتات",
+      "version": "v4.58",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "تحليل V380 وكود SparkCamera الأصلي",
+      "desc": "تقرير V380 وكود برنامج الكاميرات المكتوب لك",
+      "version": "v1.0.0",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    }
+  ]
+}
