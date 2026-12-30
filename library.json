@@ -119,5 +119,529 @@
       "public": false,
       "note": "متاح عند سارتي — اطلبه منها في الشات"
     }
+  ],
+  "files": [
+    {
+      "name": "كود البرنامج كامل",
+      "file": "كود البرنامج كامل.txt",
+      "folder": "AHMED123_Desing",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "دليل-SparkCamera",
+      "file": "دليل-SparkCamera.txt",
+      "folder": "SparkCamera",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "تعليمات-التشغيل",
+      "file": "تعليمات-التشغيل.txt",
+      "folder": "SparkChat/تجهيز-جهاز-أحمد-للسيرفر",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "تقرير-إصدارات-SparkChat",
+      "file": "تقرير-إصدارات-SparkChat.docx",
+      "folder": "SparkChat",
+      "type": "DOCX",
+      "icon": "📘",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "تقرير-إصدارات-SparkChat",
+      "file": "تقرير-إصدارات-SparkChat.txt",
+      "folder": "SparkChat",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "حزمة-مراجعة-SparkChat-1.9.1",
+      "file": "حزمة-مراجعة-SparkChat-1.9.1.md",
+      "folder": "SparkChat",
+      "type": "MD",
+      "icon": "📝",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "دليل-SparkChat",
+      "file": "دليل-SparkChat.md",
+      "folder": "SparkChat",
+      "type": "MD",
+      "icon": "📝",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "دليل-تطبيق-الآيفون",
+      "file": "دليل-تطبيق-الآيفون.md",
+      "folder": "SparkChat",
+      "type": "MD",
+      "icon": "📝",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "دليل-رمز-واتساب-التلقائي",
+      "file": "دليل-رمز-واتساب-التلقائي.md",
+      "folder": "SparkChat",
+      "type": "MD",
+      "icon": "📝",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "كود البرنامج كامل",
+      "file": "كود البرنامج كامل.txt",
+      "folder": "SparkChat",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "نص-نشر-الفيديو-الدعائي-SparkChat",
+      "file": "نص-نشر-الفيديو-الدعائي-SparkChat.txt",
+      "folder": "SparkChat",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "نصوص-إدراج-SparkChat-في-الأدلة-المجانية",
+      "file": "نصوص-إدراج-SparkChat-في-الأدلة-المجانية.txt",
+      "folder": "SparkChat",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "دليل-SparkManager2027",
+      "file": "دليل-SparkManager2027.md",
+      "folder": "SparkManager2027",
+      "type": "MD",
+      "icon": "📝",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "كود-SparkManager2027-الكامل",
+      "file": "كود-SparkManager2027-الكامل.txt",
+      "folder": "SparkManager2027",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "دليل-نشر-سيرفر-الشركة",
+      "file": "دليل-نشر-سيرفر-الشركة.md",
+      "folder": "SparkManager2027/نشر-سيرفر-الشركة",
+      "type": "MD",
+      "icon": "📝",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "دليل-Spark_AI",
+      "file": "دليل-Spark_AI.txt",
+      "folder": "Spark_AI",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "تقرير-V380",
+      "file": "تقرير-V380.txt",
+      "folder": "V380",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "تقرير-الهندسة-العكسية",
+      "file": "تقرير-الهندسة-العكسية.md",
+      "folder": "WEJA2024",
+      "type": "MD",
+      "icon": "📝",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-النشر",
+      "file": "README-النشر.md",
+      "folder": "WEJA2024/حزمة-الخادم-الخارجي",
+      "type": "MD",
+      "icon": "📝",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "دليل-WEJA2024",
+      "file": "دليل-WEJA2024.md",
+      "folder": "WEJA2024",
+      "type": "MD",
+      "icon": "📝",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "كتالوج-التقارير-القديمة",
+      "file": "كتالوج-التقارير-القديمة.md",
+      "folder": "WEJA2024",
+      "type": "MD",
+      "icon": "📝",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "كود-WEJA2024-كاملاً-1.3.0",
+      "file": "كود-WEJA2024-كاملاً-1.3.0.txt",
+      "folder": "WEJA2024",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "كود البرنامج كامل",
+      "file": "كود البرنامج كامل.txt",
+      "folder": "برامج الطابعات 3d",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "دليل البرنامج",
+      "file": "دليل البرنامج.txt",
+      "folder": "برنامج الاقساط والتمويلات",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "كود البرنامج كامل",
+      "file": "كود البرنامج كامل.txt",
+      "folder": "برنامج الاقساط والتمويلات",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "اقرأني-الربط-والتثبيت",
+      "file": "اقرأني-الربط-والتثبيت.md",
+      "folder": "برنامج-الإيجارات",
+      "type": "MD",
+      "icon": "📝",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "كود البرنامج كامل",
+      "file": "كود البرنامج كامل.txt",
+      "folder": "برنامج-الإيجارات",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "axial-fan-2inch-3blades-reverse-report",
+      "file": "axial-fan-2inch-3blades-reverse-report.txt",
+      "folder": "برنامج-التروس-والمراوح/أمثلة",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "centrifugal-rotor-80mm-M8-report",
+      "file": "centrifugal-rotor-80mm-M8-report.txt",
+      "folder": "برنامج-التروس-والمراوح/أمثلة",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "gear-spur-m2-z20-report",
+      "file": "gear-spur-m2-z20-report.txt",
+      "folder": "برنامج-التروس-والمراوح/أمثلة",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "دليل-برنامج-التروس-والمراوح",
+      "file": "دليل-برنامج-التروس-والمراوح.md",
+      "folder": "برنامج-التروس-والمراوح",
+      "type": "MD",
+      "icon": "📝",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "كود البرنامج كامل",
+      "file": "كود البرنامج كامل.txt",
+      "folder": "برنامج-التروس-والمراوح",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "دليل-SparkChat",
+      "file": "دليل-SparkChat.md",
+      "folder": ".",
+      "type": "MD",
+      "icon": "📝",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "اقرأني-مشروع-المخرطة-2027",
+      "file": "اقرأني-مشروع-المخرطة-2027.txt",
+      "folder": "مشروع-المخرطة-2027",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-v4.10-إيقاف-وميض-الأزرار",
+      "file": "README-v4.10-إيقاف-وميض-الأزرار.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-v4.11-السحب-واحتواء-الكتابة",
+      "file": "README-v4.11-السحب-واحتواء-الكتابة.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-v4.12-حجم-الخط-ولون-التحذير",
+      "file": "README-v4.12-حجم-الخط-ولون-التحذير.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-v4.13-السهم-والسحب-مثل-الايفون",
+      "file": "README-v4.13-السهم-والسحب-مثل-الايفون.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-v4.16-هوم-للنماذج-فقط",
+      "file": "README-v4.16-هوم-للنماذج-فقط.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-v4.2-اللغة",
+      "file": "README-v4.2-اللغة.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-v4.3-العربية-والارتعاش",
+      "file": "README-v4.3-العربية-والارتعاش.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-v4.4-ثبات-اللمس",
+      "file": "README-v4.4-ثبات-اللمس.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-v4.5-لون-الواجهة",
+      "file": "README-v4.5-لون-الواجهة.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-v4.6-إصلاح-التجميع",
+      "file": "README-v4.6-إصلاح-التجميع.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-v4.7-رجوع-وتراجع-وتخطي",
+      "file": "README-v4.7-رجوع-وتراجع-وتخطي.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-v4.8-الشاشات-والمدخلات",
+      "file": "README-v4.8-الشاشات-والمدخلات.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-v4.9-إيقاف-الرعشة",
+      "file": "README-v4.9-إيقاف-الرعشة.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-إصلاح-تحذيرات-الفئات",
+      "file": "README-إصلاح-تحذيرات-الفئات.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-الرفع",
+      "file": "README-الرفع.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "README-فحص-المكتبات-ثم-الرفع",
+      "file": "README-فحص-المكتبات-ثم-الرفع.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "حل-خطأ-LovyanGFX-Arduino-1.8.5",
+      "file": "حل-خطأ-LovyanGFX-Arduino-1.8.5.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "مكتبات-البرنامج-المطلوبة",
+      "file": "مكتبات-البرنامج-المطلوبة.txt",
+      "folder": "مشروع-المخرطة-2027/البرنامج",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "خطوات-التثبيت-والتحقق",
+      "file": "خطوات-التثبيت-والتحقق.txt",
+      "folder": "مشروع-المخرطة-2027/التعريفات",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "تقرير-إصدارات-الشاشة",
+      "file": "تقرير-إصدارات-الشاشة.docx",
+      "folder": "مشروع-المخرطة-2027/التقارير",
+      "type": "DOCX",
+      "icon": "📘",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "تقرير-إصدارات-الشاشة",
+      "file": "تقرير-إصدارات-الشاشة.txt",
+      "folder": "مشروع-المخرطة-2027/التقارير",
+      "type": "TXT",
+      "icon": "📄",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "CrowPanel-BoLang-P1-UART0-wiring",
+      "file": "CrowPanel-BoLang-P1-UART0-wiring.pdf",
+      "folder": "مشروع-المخرطة-2027/التوصيلات",
+      "type": "PDF",
+      "icon": "📕",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "FORMAT-FT1170-wiring-diagram",
+      "file": "FORMAT-FT1170-wiring-diagram.pdf",
+      "folder": "مشروع-المخرطة-2027/التوصيلات",
+      "type": "PDF",
+      "icon": "📕",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    },
+    {
+      "name": "GEDEIHEN-E-Leadscrew-wiring-diagram",
+      "file": "GEDEIHEN-E-Leadscrew-wiring-diagram.pdf",
+      "folder": "مشروع-المخرطة-2027/التوصيلات",
+      "type": "PDF",
+      "icon": "📕",
+      "public": false,
+      "note": "متاح عند سارتي — اطلبه منها في الشات"
+    }
   ]
 }
